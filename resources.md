@@ -17,3 +17,4 @@ These resources help me understand:
 - How to resolve merge conflicts
 - Markdown is useful because it makes README files and notes easy to read and format.
 
+This file was updated after peer review suggestions.
